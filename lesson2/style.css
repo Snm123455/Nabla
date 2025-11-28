@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    
+}
+
+/*1page*/
+.header {
+    display: flex;
+    color: #2b2b91;
+    
+    
+}
+
+.element1{
+   padding: 10px 40px 10px 5px;
+   font-size: 23px;
+   font-weight: 1000;
+   font-family: 'Ubuntu';
+   
+}
+
+.header-list {
+    list-style: none;
+    display: flex;
+    padding: 15px;
+    font-family: 'Ubuntu';
+    font-weight: 400;
+}
+
+.header-links {
+    color: #2b2b91;
+    text-decoration: none;
+    padding: 15px;
+    
+}
+/*1page*/
+
+/*button*/
+.btn {
+    display: flex;
+    outline: none;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 9px 0px 12px 700px;
+}
+
+.btn2{
+    padding: 8px 12px;
+    outline: none;
+    border: none;
+    border-radius: 23px;
+    background-color: #2626c0;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: none;
+}
+/*button*/
+
+@font-face {
+    font-family: Abril_fatface ;
+    src: url(font/Abril_Fatface/AbrilFatface-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Ubuntu ;
+    src: url(font/Ubuntu/Ubuntu-Bold.ttf);
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Ubuntu ;
+    src: url(font/Ubuntu/Ubuntu-BoldItalic.ttf);
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-Italic.ttf);
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-Light.ttf);
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-LightItalic.ttf);
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-Medium.ttf);
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-MediumItalic.ttf);
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(font/Ubuntu/Ubuntu-Regular.ttf);
+    font-weight: 400;
+    font-style: normal;
+}
+
+.block{
+    width: 100%;
+    height: 703px;
+    background-color: #C7E3E9;
+    display: flex;
+    position: relative;
+}
+
+.block__caption{
+    display: flex;
+    font-family: 'Abril_Fatface';
+    color: #040062;
+    flex-direction: column-reverse;
+}
+
+.block__container{
+    max-width: 856px;
+    margin: 0 auto;
+    position: relative;
+    bottom: 0;
+}
+
+.block__image{
+     position: relative;
+}
+
+
+.block__photo{
+     position: absolute;
+}
+
+.left{
+    top: -260px;
+    right: 450px;
+}
+
+.right{
+    top: -250px;
+    left: 450px;
+}
+
+.logo{
+    bottom: 470px;
+    left: -110px;
+}
+
+.block__content{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    margin: 100px 30px 100px 30px;
+}
+
+
+.text1{
+    font-size: 60px;
+}
+
+.text2{
+    font-size: 80px;
+}
+
+.text3{
+    font-size: 110px;
+}
+
+/*2page*/
+.block2 {
+    padding-top: 170px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.block2__page2{
+    margin: 170px 60px 358px 60px;
+}
+
+.block__title{
+    font-size: 48px;
+    font-family: 'Abril_Fatface';
+    font-weight: 400;
+    color: #040062;
+    padding: 0px 99px 0px 0px;
+}
+
+.block__text{
+    font-size: 18px;
+    font-family: 'Ubuntu';
+    font-weight: 400;
+    color: #6D758D;
+    padding: 32px 60px 0px 0px;
+}
+
+.block__left--side{
+    width: 50%;
+    background-color: #FEF1EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.block__image{
+    margin: 70px 207px;
+    height: 500px;
+    width: 280px;
+    border-radius: 38px;
+    object-fit: cover;
+}
+
+/*2page*/
+
+/*3page*/
+.block3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.block3__page3{
+    margin: 170px 100px 358px 60px
+}
+
+.block__right--side{
+    width: 50%;
+    background-color: #C7E3E9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*2page*/
+
+/*3page*/
+.block4{
+    padding-top: 170px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.block4__page4{
+    margin: 170px 60px 358px 60px;
+}
+
+.block__text, .block__desc{
+    font-size: 18px;
+    font-family: 'Ubuntu';
+    font-weight: 400;
+    color: #6D758D;
+    padding: 32px 60px 0px 0px;
+}
+
+/*3page*/
+
+/*4page*/
+
+.block5{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.block5__page5{
+    margin: 170px 60px 358px 60px
+}
+
+/*4page*/
+
+/*5page*/
+
+.block6{
+    padding-top: 170px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.block6__page6{
+    margin: 170px 60px 358px 60px;
+}
+
+/*5page*/
+
+/*footer*/
+
+.footer{
+    margin: 0;
+    width: 100%;
+    height: 127px;
+}
+
+.footer__main{
+    padding: 180px 0px 110px 0px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.footer__logo{
+    font-size: 25px;
+    color: #040062;
+    font-weight: 600;
+    font-family: 'Ubuntu';
+    margin-right: 100px;
+}
+
+.footer__column{
+    display: flex;
+    flex-direction: column;
+    margin-right: 10px;
+}
+
+
+.footer__scl{
+     margin: 0px 0px 5px 40px;
+     margin-bottom: 20px;
+
+
+}
+
+.footer__right{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 7px;
+}
+
+.footer__copyright{
+   display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #6D758D;
+}
+
+.footer__copyright , .footer__column{
+    font-family: 'Ubuntu';
+}
+
+.footer__links{
+    font-size: 18px;
+    color: #040062;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.footer__elements{
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #6D758D;
+    margin-right: 50px;
+}
+
+.footer__social{
+    margin-left: 170px;
+}
